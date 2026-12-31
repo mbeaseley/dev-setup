@@ -1,4 +1,4 @@
-# vim-and-zsh
+# Dev Setup
 Personal vim and oh my zsh setup
 
 ## Mac Setup
